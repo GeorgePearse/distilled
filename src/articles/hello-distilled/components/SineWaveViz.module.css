@@ -1,0 +1,28 @@
+.container {
+  margin: 2rem 0;
+}
+
+.controls {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.control input[type='range'] {
+  width: 120px;
+}
+
+.svg {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: #fafafa;
+}
